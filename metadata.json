@@ -1,0 +1,6 @@
+{
+  "name": "Natal Feliz 2026 — Associação Vidapontocom",
+  "description": "Portal oficial para leitura, preenchimento e assinatura digital do Termo de Participação e Cessão de Imagem da campanha Natal Feliz 2026 da Associação Vidapontocom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
