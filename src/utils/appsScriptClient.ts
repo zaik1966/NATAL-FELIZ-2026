@@ -5,7 +5,8 @@ const RECORDS_STORAGE_KEY = 'nf26_signed_records';
 
 // Se desejar fixar a URL do seu Web App (/exec) diretamente no código para todos os dispositivos,
 // substitua a string vazia abaixo pela URL terminada em /exec gerada no Google Apps Script.
-export const DEFAULT_APPS_SCRIPT_ENDPOINT = '';
+export const DEFAULT_APPS_SCRIPT_ENDPOINT =
+  'https://script.google.com/macros/s/AKfycbwzbbNWG8ChK5G-QcRUgzW2KNUTK57zg-DedyMOnKoUXe3xHBLxcRCalGGy-MEzWx6VEA/exec';
 
 export const SHEET_COLUMNS = [
   'Recebido em',
