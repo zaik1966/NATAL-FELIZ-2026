@@ -51,12 +51,8 @@ export function isValidAppsScriptUrl(url: string): boolean {
 
 export function getConfiguredEndpoint(): string {
   try {
-    const params = new URLSearchParams(window.location.search);
-    const paramEndpoint = params.get('endpoint');
-    if (paramEndpoint && isValidAppsScriptUrl(paramEndpoint)) {
-      localStorage.setItem(ENDPOINT_STORAGE_KEY, paramEndpoint.trim());
-      return paramEndpoint.trim();
-    }
+    // Seguranca: o endpoint NAO pode mais ser definido por link (?endpoint=),
+    // para ninguem desviar os dados dos termos para outro script.
     const stored = localStorage.getItem(ENDPOINT_STORAGE_KEY);
     if (stored) return stored.trim();
   } catch {
